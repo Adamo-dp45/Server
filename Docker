@@ -62,7 +62,7 @@
 - En.. d'erreur *Error response from daemon: conflict: unable to delete dece6673f3e0 (must be forced) - image is being used by stopped container f45240837ac0* après la configuration, on supprime d'abord l'image `docker image rm IMAGE_ID`, s'il est utilisé par un conteneur alors `docker image rm IMAGE_ID --force` et supprimé le conteneur `docker ps -a` - `docker rm CONTAINER_ID`
 
 - **Symfony**
-    > On.. crée des dossiers à la racine en plus du `docker-compose.yml`, `apache` pour configurer le hot virtuel, `app` qui contient l'application, `mysql` pour la base de données et `php` pour la configuration php, on.. `localhost:8000`
+    > On.. crée des dossiers à la racine en plus du `docker-compose.yml` ou `compose.yaml`.., `apache` pour configurer le hot virtuel, `app` qui contient l'application, `mysql` pour la base de données et `php` pour la configuration php, on.. `localhost:8000`
     > Pour excuter les commandes dans le conteneur.. pour installer des dépendances ex..
         > docker compose exec php bash : Pour se connecter et exécuter un shell ou `.. /bin/bash`, puis on sera connecter dans le conteneur en `root`, ensuite `composer install`
             > Ou.. `docker compose exec php composer install`
@@ -74,7 +74,21 @@
 
 
 
-ca ne marche pas
+
+
+
+- !! problème de permissions avec `docker` (si on essaie de monter un volume de notre système vers un conteneur et que ce conteneur écrit des fichiers )
+
+
+
+Docker Sandboxes et AI Governance : pour les agents ia
+
+
+
+
+
+
+
 
 
 > L'option `volume` du `docker-compose..` !! stocker les données persistantes hors du conteneur

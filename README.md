@@ -1,5 +1,34 @@
 ### Server
 
+
+
+
+
+Claude : On vas mettre en place un serveur web complet :: en partant étape par étape...!!
+
+
+
+**PHPBrew** : Un outil qui permet de faire cohabiter plusieurs versions de php sur un système (on.. avoir un site qui fonctionne avec php 7.1 et un autre avec 7.2 ou autre), avec phpbrew on vas pouvoir spécifier quelle version on vas installé et quelle module on vas installé dessus et pouvoir changer de version comme on veut :: claude pour principe
+  phpbrew est un outil en ligne de commande qui compile, installe et gère plusieurs versions de PHP directement dans votre dossier $HOME (sans besoin de droits root). Pratique quand vous devez jongler entre différents projets PHP ou tester des options de compilation précises.
+    - permet de 
+      Installer plusieurs versions côte à côte (releases stables, branches, versions de dev).
+      Changer de version à la volée dans votre shell (Bash, Zsh, Fish).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 - Un serveur informatique est un dispositif informatique matériel ou logiciel qui offre des services à différents clients
     > On doit d'abord installer un système d'exploitation
         > Linux (sans bureau) open source et il a plusieurs distributions
@@ -114,7 +143,22 @@
 
 
 
-
+Distribution Linux :
+- Ubuntu
+- Kali Linux
+- MINT
+- RHEL
+- ALMALINUX
+- DEPPERMINT OS
+- ARCH LINUX
+- FEDORA
+- TALIS OS
+- DEBIAN
+- POPIS OS
+- OPENSUSE
+- GENTOO
+- NIX OS
+- CENT OS STREAM
 
 
 
