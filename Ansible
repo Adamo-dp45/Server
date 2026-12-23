@@ -5,7 +5,7 @@
         > On met un nom de groupe [groupe] suivi des `ip` de nos différents serveurs et quand on vas vouloir créer notre recette et on indique sur quel groupe on install nos outils
 
     > Pour créer ces recettes ansible utilise la syntaxe `yaml`
-        > Si on'a des serveurs qui utilisent différents login, on peut préciser pour chacun des serveurs comment se logger - `hosts` - `ansible_user`, la connexion se fait via une `clé ssh`
+        > Si on a des serveurs qui utilisent différents login, on peut préciser pour chacun des serveurs comment se logger - `hosts` - `ansible_user`, la connexion se fait via une `clé ssh`
         > Ansible utilise un système de module qui permet d'indiquer différents tâches à éffectuer
             > Packaging modules : Permet d'installer des chose qui intègre tous les modules qui permettent d'intéragir avec les gestionnaires de paquets, dans notre cas `apt`
 
