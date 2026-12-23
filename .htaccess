@@ -17,7 +17,7 @@
     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
     ```
 
-- Le HSTS pour forcer le navigateur à ne plus tenter le HTTP (optionnel)
+- HSTS pour forcer le navigateur à ne plus tenter le HTTP `o`
     ```
     <IfModule mod_headers.c>
         Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
@@ -29,7 +29,7 @@
     Redirect 301 /ancienne-page.html /nouvelle-page.html
     ```
 
-- Protéger un répertoire avec un mot de passe
+- !! protéger un répertoire avec un mot de passe
     ```
     AuthType Basic
     AuthName "Restricted Access"
@@ -37,19 +37,19 @@
     Require valid-user
     ```
 
-- Pour définir une page d'erreur personnalisée
+- !! définir une page d'erreur personnalisée
     ```
     ErrorDocument 404 /404.html
     ```
 
-- Pour contrôler l'accès par Ip
+- !! contrôler l'accès par ip
     ```
     Order Deny,Allow
     Deny from all
     Allow from 123.456.789.000
     ```
 
-- Cache HTTP
+- Le cache HTTP
     ```
 <IfModule mod_expires.c>
     ExpiresActive On
@@ -80,17 +80,17 @@
 </IfModule>
     ```
 
-- mod_expires : Définit combien de temps les fichiers doivent être mis en cache dans le navigateur
-- mod_headers : Permet d'ajouter des en-têtes HTTP, comme la compression gzip
+- `mod_expires` permet de définir combien de temps les fichiers doivent être mis en cache dans le navigateur
+- `mod_headers` !! d'ajouter des en têtes HTTP comme la compression gzip
 
-- Compression avec Gzip ou Brotli
+- La compression avec `Gzip` ou `Brotli`
     ```
 <IfModule mod_deflate.c>
     AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript
 </IfModule>
     ```
 
-- Pour limiter l’accès aux fichiers sensibles
+- Pour limiter l'accès aux fichiers sensibles
     ```
 <FilesMatch "\.(htaccess|htpasswd|ini|conf|env)$">
     Require all denied
